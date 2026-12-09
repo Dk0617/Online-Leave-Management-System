@@ -47,7 +47,7 @@ function EditedMark({ note }: { note: string | null }) {
   return (
     <span
       title={`Edited by HOD — was ${note}`}
-      className="ml-1.5 inline-flex items-center rounded-full bg-[rgba(245,158,11,0.12)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--warn)] ring-1 ring-inset ring-[rgba(245,158,11,0.25)]"
+      className="ml-1.5 inline-flex items-center rounded-full bg-[rgba(202, 64, 22, 0.12)] px-1.5 py-0.5 text-[10px] font-semibold text-[var(--warn)] ring-1 ring-inset ring-[rgba(245,158,11,0.25)]"
     >
       <span aria-hidden>✏️</span>
     </span>
