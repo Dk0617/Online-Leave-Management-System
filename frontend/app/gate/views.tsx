@@ -364,8 +364,8 @@ export function Verify({ portal }: { portal: ReturnType<typeof useGatePortal> })
         <div
           className={`rounded-xl border p-4 ${
             result.found && result.valid
-              ? "border-[rgba(34,197,94,0.3)] bg-[rgba(34,197,94,0.06)]"
-              : "border-[rgba(239,68,68,0.3)] bg-[rgba(239,68,68,0.06)]"
+              ? "border-[rgba(35, 146, 76, 0.3)] bg-[rgba(34,197,94,0.06)]"
+              : "border-[rgba(211, 18, 18, 0.3)] bg-[rgba(239,68,68,0.06)]"
           }`}
         >
           {!result.found && (
